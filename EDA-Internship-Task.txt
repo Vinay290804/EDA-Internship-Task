@@ -1,0 +1,22 @@
+# Exploratory Data Analysis (EDA)
+
+## Objective
+Understand dataset structure and identify data types, missing values, and basic statistics.
+
+## Tools Used
+- Python
+- Pandas
+- NumPy
+- Jupyter Notebook
+
+## Tasks Performed
+1. Loaded dataset using Pandas.
+2. Identified numerical and categorical variables.
+3. Used info() and describe().
+4. Checked missing values.
+5. Found unique categorical values.
+6. Analyzed shape and dimensions.
+7. Examined data types.
+
+## Outcome
+Gained understanding of dataset structure and EDA fundamentals.
